@@ -6,7 +6,7 @@
 
 > *"Stop scrolling or YAMETE will do it for you"*
 
-Une extension Chrome qui **punit les scrolleurs compulsifs** de Shorts/Reels avec un compte à rebours chaotique. Chaque fois que tu reviens, le temps diminue.
+Une extension Firefox qui **punit les scrolleurs compulsifs** de Shorts/Reels avec un compte à rebours chaotique. Chaque fois que tu reviens, le temps diminue.
 
 ---
 
@@ -34,7 +34,7 @@ yamete-scrolling/
 ##  Installation
 
 1. Clone ou télécharge le repo
-2. Ouvre Chrome → `chrome://extensions/`
+2. Ouvre Firefox → `Firefox://extensions/`
 3. Active le **mode développeur** (en haut à droite)
 4. Clique **"Charger l'extension non empaquetée"**
 5. Sélectionne le dossier du projet
@@ -53,7 +53,7 @@ Si tu n'es pas sur ces pages → la popup se ferme automatiquement.
 
 ### Compte à rebours
 - **60 secondes** au départ
-- **-10% à chaque récidive** (stocké via `chrome.storage.local`)
+- **-10% à chaque récidive** (stocké via `Firefox.storage.local`)
 - La popup s'ouvre automatiquement sur les Shorts/Reels
 
 ### Punitions progressives
@@ -100,7 +100,7 @@ Si tu n'es pas sur ces pages → la popup se ferme automatiquement.
 ## 🛠️ Tech Stack
 
 - **Manifest V3**
-- **Chrome Extension API** (`chrome.scripting`, `chrome.storage`, `chrome.tabs`)
+- **Firefox Extension API** (`firefox.scripting`, `Firefox.storage`, `Firefox.tabs`)
 - **Vanilla JS**
 
 ---
